@@ -1,0 +1,110 @@
+{
+  "macro": 71.81,
+  "n_tasks": 20,
+  "metric_mode": "lenient",
+  "per_source": {
+    "AnEM": {
+      "f1": 58.85,
+      "n": 137,
+      "metric": "entity"
+    },
+    "AnEM-COREF": {
+      "f1": 92.86,
+      "n": 14,
+      "metric": "entity"
+    },
+    "BC5CDR": {
+      "f1": 93.86,
+      "n": 100,
+      "metric": "bio"
+    },
+    "BC5CDR-RE": {
+      "f1": 21.07,
+      "n": 500,
+      "metric": "entity"
+    },
+    "BioInfer-RE": {
+      "f1": 34.61,
+      "n": 142,
+      "metric": "entity"
+    },
+    "BioNLP-2009": {
+      "f1": 86.12,
+      "n": 260,
+      "metric": "entity"
+    },
+    "BioNLP-2011-GE": {
+      "f1": 85.23,
+      "n": 100,
+      "metric": "entity"
+    },
+    "BioNLP-2011-ID": {
+      "f1": 79.85,
+      "n": 117,
+      "metric": "entity"
+    },
+    "BioNLP-2011-REL": {
+      "f1": 86.25,
+      "n": 260,
+      "metric": "entity"
+    },
+    "BioNLP-2013-CG": {
+      "f1": 81.5,
+      "n": 200,
+      "metric": "entity"
+    },
+    "BioNLP-2013-GE": {
+      "f1": 76.55,
+      "n": 256,
+      "metric": "entity"
+    },
+    "BioNLP-2013-GRO": {
+      "f1": 42.31,
+      "n": 100,
+      "metric": "entity"
+    },
+    "BioRED": {
+      "f1": 86.9,
+      "n": 100,
+      "metric": "entity"
+    },
+    "MLEE-COREF": {
+      "f1": 95.58,
+      "n": 113,
+      "metric": "entity"
+    },
+    "MLEE-EE": {
+      "f1": 11.8,
+      "n": 87,
+      "metric": "entity"
+    },
+    "MedDialog": {
+      "f1": 99.18,
+      "n": 122,
+      "metric": "cls",
+      "extracted": 122
+    },
+    "MedQA": {
+      "f1": 59.07,
+      "n": 1273,
+      "metric": "em"
+    },
+    "NCBI-disease": {
+      "f1": 92.84,
+      "n": 100,
+      "metric": "bio"
+    },
+    "PubMedQA-labeled": {
+      "f1": 58.86,
+      "n": 500,
+      "metric": "cls",
+      "extracted": 500
+    },
+    "SciFact": {
+      "f1": 92.86,
+      "n": 319,
+      "metric": "cls",
+      "extracted": 319
+    }
+  }
+}

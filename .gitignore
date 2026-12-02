@@ -1,0 +1,7 @@
+models/
+outputs/
+MBioLLM/
+__pycache__/
+*.pyc
+*.log
+v1/results/table_*.md

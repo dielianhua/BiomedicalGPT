@@ -1,0 +1,27 @@
+{
+  "macro": 45.32,
+  "macro_published": 2.1,
+  "macro_strict_recomputed": 2.1,
+  "n_tasks": 1,
+  "metric_mode": "lenient",
+  "strict_reproduction_ok": true,
+  "changed_tasks": [
+    {
+      "source": "SciFact",
+      "strict": 2.1,
+      "lenient": 45.32
+    }
+  ],
+  "per_source": {
+    "SciFact": {
+      "f1": 45.32,
+      "n": 209,
+      "metric": "cls",
+      "f1_strict": 2.1,
+      "lenient_delta": 43.23,
+      "n_extracted": 189,
+      "n_ambiguous": 4
+    }
+  },
+  "synced_from": "D:/workspace/zjq/final_v1/final_v1\\sci209\\mmedl3\\metrics_lenient.json"
+}

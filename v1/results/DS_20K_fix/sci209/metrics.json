@@ -1,0 +1,13 @@
+{
+  "macro": 86.53,
+  "n_tasks": 1,
+  "metric_mode": "lenient",
+  "per_source": {
+    "SciFact": {
+      "f1": 86.53,
+      "n": 209,
+      "metric": "cls",
+      "extracted": 209
+    }
+  }
+}

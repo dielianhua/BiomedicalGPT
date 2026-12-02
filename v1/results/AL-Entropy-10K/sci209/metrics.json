@@ -1,0 +1,27 @@
+{
+  "macro": 90.11,
+  "macro_published": 89.26,
+  "macro_strict_recomputed": 89.26,
+  "n_tasks": 1,
+  "metric_mode": "lenient",
+  "strict_reproduction_ok": true,
+  "changed_tasks": [
+    {
+      "source": "SciFact",
+      "strict": 89.26,
+      "lenient": 90.11
+    }
+  ],
+  "per_source": {
+    "SciFact": {
+      "f1": 90.11,
+      "n": 209,
+      "metric": "cls",
+      "f1_strict": 89.26,
+      "lenient_delta": 0.86,
+      "n_extracted": 209,
+      "n_ambiguous": 0
+    }
+  },
+  "synced_from": "D:/workspace/zjq/final_v1/final_v1\\sci209\\alentropy\\metrics_lenient.json"
+}

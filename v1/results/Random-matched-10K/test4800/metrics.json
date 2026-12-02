@@ -1,0 +1,142 @@
+{
+  "macro": 70.75,
+  "macro_published": 67.53,
+  "macro_strict_recomputed": 67.53,
+  "n_tasks": 20,
+  "metric_mode": "lenient",
+  "strict_reproduction_ok": true,
+  "changed_tasks": [
+    {
+      "source": "MedDialog",
+      "strict": 33.46,
+      "lenient": 91.16
+    },
+    {
+      "source": "MedQA",
+      "strict": 46.9,
+      "lenient": 53.18
+    },
+    {
+      "source": "SciFact",
+      "strict": 71.76,
+      "lenient": 72.07
+    }
+  ],
+  "per_source": {
+    "AnEM": {
+      "f1": 63.77,
+      "n": 137,
+      "metric": "entity"
+    },
+    "AnEM-COREF": {
+      "f1": 76.19,
+      "n": 14,
+      "metric": "entity"
+    },
+    "BC5CDR": {
+      "f1": 89.49,
+      "n": 100,
+      "metric": "bio"
+    },
+    "BC5CDR-RE": {
+      "f1": 35.73,
+      "n": 500,
+      "metric": "entity"
+    },
+    "BioInfer-RE": {
+      "f1": 41.67,
+      "n": 142,
+      "metric": "entity"
+    },
+    "BioNLP-2009": {
+      "f1": 86.83,
+      "n": 260,
+      "metric": "entity"
+    },
+    "BioNLP-2011-GE": {
+      "f1": 84.99,
+      "n": 100,
+      "metric": "entity"
+    },
+    "BioNLP-2011-ID": {
+      "f1": 80.7,
+      "n": 117,
+      "metric": "entity"
+    },
+    "BioNLP-2011-REL": {
+      "f1": 86.65,
+      "n": 260,
+      "metric": "entity"
+    },
+    "BioNLP-2013-CG": {
+      "f1": 84.75,
+      "n": 200,
+      "metric": "entity"
+    },
+    "BioNLP-2013-GE": {
+      "f1": 76.39,
+      "n": 256,
+      "metric": "entity"
+    },
+    "BioNLP-2013-GRO": {
+      "f1": 43.99,
+      "n": 100,
+      "metric": "entity"
+    },
+    "BioRED": {
+      "f1": 86.86,
+      "n": 100,
+      "metric": "entity"
+    },
+    "MLEE-COREF": {
+      "f1": 90.56,
+      "n": 113,
+      "metric": "entity"
+    },
+    "MLEE-EE": {
+      "f1": 29.71,
+      "n": 87,
+      "metric": "entity"
+    },
+    "MedDialog": {
+      "f1": 91.16,
+      "n": 122,
+      "metric": "cls",
+      "f1_strict": 33.46,
+      "lenient_delta": 57.7,
+      "n_extracted": 106,
+      "n_ambiguous": 15
+    },
+    "MedQA": {
+      "f1": 53.18,
+      "n": 1273,
+      "metric": "em",
+      "f1_strict": 46.9,
+      "lenient_delta": 6.28
+    },
+    "NCBI-disease": {
+      "f1": 85.93,
+      "n": 100,
+      "metric": "bio"
+    },
+    "PubMedQA-labeled": {
+      "f1": 54.37,
+      "n": 500,
+      "metric": "cls",
+      "f1_strict": 54.37,
+      "lenient_delta": 0.0,
+      "n_extracted": 500,
+      "n_ambiguous": 0
+    },
+    "SciFact": {
+      "f1": 72.07,
+      "n": 319,
+      "metric": "cls",
+      "f1_strict": 71.76,
+      "lenient_delta": 0.31,
+      "n_extracted": 243,
+      "n_ambiguous": 0
+    }
+  },
+  "synced_from": "D:/workspace/zjq/final_v1/final_v1\\base\\randommatched\\metrics_lenient.json"
+}
